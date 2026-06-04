@@ -1,0 +1,435 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f vlog 2021.2_1 2021.05, May 15 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 d/home/yogendra
+T_opt
+!s110 1779097737
+VRCYL1>eHRb[>]UHanAZ352
+Z2 04 10 4 work ser_add_tb fast 0
+=1-000ae431a4f1-6a0ae089-aadf-29fb
+Z3 !s124 OEM100
+Z4 o-quiet -auto_acc_if_foreign -work work +acc
+Z5 tCvgOpt 0
+n@_opt
+Z6 OL;O;2021.2_1;73
+T_opt1
+!s110 1778840499
+Vh0Z3>X5C0EZYU]`OW=;<V2
+04 8 4 work ser_d_tb fast 0
+=1-000ae431a4f1-6a06f3b2-e5d7f-33c3
+R3
+R4
+R5
+n@_opt1
+R6
+R1
+T_opt2
+!s110 1779095999
+VMJX4T`^cWdbN;6?kAg]kH2
+R2
+=1-000ae431a4f1-6a0ad9be-f07cc-27d1
+R3
+o-quiet -auto_acc_if_foreign -work work
+R5
+n@_opt2
+R6
+R1
+vD_ff
+Z7 !s110 1779095984
+!i10b 1
+!s100 lnFjHTgz1`=Q7z>nQE90?1
+INFY<CC^ILX_YS^?BGX7T83
+Z8 d/home/yogendra/Documents/Assignments/Serial Adder
+Z9 w1778826409
+Z10 8D_ff.v
+Z11 FD_ff.v
+!i122 154
+L0 9 11
+Z12 VDg1SIo80bB@j0V0VzS_@n1
+Z13 OL;L;2021.2_1;73
+r1
+!s85 0
+31
+Z14 !s108 1779095984.000000
+Z15 !s107 D_ff.v|Full_Adder.v|SIPO.v|PISO.v|FSM.v|/home/yogendra/Documents/Assignments/Serial Adder/serial_adder.v|
+Z16 !s90 -F=/home/yogendra/Documents/Assignments/Serial Adder/vlog.opt|-F=|-reportprogress|300|-work|work|/home/yogendra/Documents/Assignments/Serial Adder/serial_adder.v|
+!i113 0
+Z17 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z18 tCoverage 63 CvgOpt 0
+n@d_ff
+vD_ff_tb
+R7
+!i10b 1
+!s100 Q1Q>XBCoQAzMlj2Xnb]dW2
+IU@[Mz;kKZDKgBk_6IiS?h3
+R8
+R9
+R10
+R11
+!i122 154
+Z19 L0 21 22
+R12
+R13
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 0
+R17
+R18
+n@d_ff_tb
+vfsm
+R7
+!i10b 1
+!s100 nS9859KfP:KWz1>E0AJ`E0
+IO;lHb`A?XQ_>PCaDbo2XN0
+R8
+Z20 w1779093548
+Z21 8FSM.v
+Z22 FFSM.v
+!i122 154
+L0 8 28
+R12
+R13
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 0
+R17
+R18
+vfsm_tb
+R7
+!i10b 1
+!s100 hH=e<EVoH@aR0>ODYN:e^2
+IcHK`X9[]DQ[aR3e=]8;JP1
+R8
+R20
+R21
+R22
+!i122 154
+L0 37 25
+R12
+R13
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 0
+R17
+R18
+vFull_Adder
+R7
+!i10b 1
+!s100 VNigd2BUHd^```aYU7hhU2
+I2h`DCKEhL7_T[HzPQ^zeO3
+R8
+Z23 w1778825884
+Z24 8Full_Adder.v
+Z25 FFull_Adder.v
+!i122 154
+L0 11 9
+R12
+R13
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 0
+R17
+R18
+n@full_@adder
+vFull_Adder_tb
+R7
+!i10b 1
+!s100 MO027kK>@oKZQ[XZ;Q<hF2
+I36fYRgagbaHPRTCVe[n]P0
+R8
+R23
+R24
+R25
+!i122 154
+R19
+R12
+R13
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 0
+R17
+R18
+n@full_@adder_tb
+vpiso
+R7
+!i10b 1
+!s100 jI==fY^R06XOnCVS9oNHH3
+IA17GKN??7?3Sc`nS]9mBl0
+R8
+Z26 w1778826376
+Z27 8PISO.v
+Z28 FPISO.v
+!i122 154
+L0 10 12
+R12
+R13
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 0
+R17
+R18
+vpiso_tb
+R7
+!i10b 1
+!s100 j1PJ0C3hP1WRUo195C_SB2
+IO8_2BHEGS`KE7LjI@BQhm3
+R8
+R26
+R27
+R28
+!i122 154
+L0 23 24
+R12
+R13
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 0
+R17
+R18
+vser_add_tb
+R7
+!i10b 1
+!s100 =VDYLIW[MI9[DeOA1`dbk3
+I60a3KGVS2K9L@o?^K]E2I3
+R8
+Z29 w1779095968
+Z30 8/home/yogendra/Documents/Assignments/Serial Adder/serial_adder.v
+Z31 F/home/yogendra/Documents/Assignments/Serial Adder/serial_adder.v
+!i122 154
+L0 54 83
+R12
+R13
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 0
+R17
+R18
+vser_d_tb
+!s110 1778840474
+!i10b 1
+!s100 X=Y^jkI61k801gc=ik`8P0
+I^DdNADY3lHI4j4ACE:Z_F2
+R8
+w1778840423
+8/home/yogendra/Documents/Assignments/Serial Adder/sa.v
+F/home/yogendra/Documents/Assignments/Serial Adder/sa.v
+!i122 98
+L0 48 83
+R12
+R13
+r1
+!s85 0
+31
+!s108 1778840474.000000
+!s107 D_ff.v|Full_Adder.v|SIPO.v|PISO.v|FSM.v|/home/yogendra/Documents/Assignments/Serial Adder/sa.v|
+!s90 -F=/home/yogendra/Documents/Assignments/Serial Adder/vlog.opt|-F=|-reportprogress|300|-work|work|/home/yogendra/Documents/Assignments/Serial Adder/sa.v|
+!i113 0
+R17
+R18
+vserialadder
+R7
+!i10b 1
+!s100 ZLA5B9>MjG0mIE3cBkTGl1
+I[F@kHRe[Mal7?0^V6nSi:2
+R8
+R29
+R30
+R31
+!i122 154
+L0 16 36
+R12
+R13
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 0
+R17
+R18
+vsipo
+R7
+!i10b 1
+!s100 P?M]mD0R9S>IIHJCLg`O20
+I7XbLECQcn_F?=eSH^E@Db1
+R8
+Z32 w1778826177
+Z33 8SIPO.v
+Z34 FSIPO.v
+!i122 154
+L0 9 15
+R12
+R13
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 0
+R17
+R18
+vsipo_tb
+R7
+!i10b 1
+!s100 4UeebB0;Q:Eh5jRXb]^N[2
+I?=h`>:<Riz?@ZH88DAz<I0
+R8
+R32
+R33
+R34
+!i122 154
+L0 25 42
+R12
+R13
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 0
+R17
+R18
